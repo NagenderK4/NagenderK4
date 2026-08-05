@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Nagender Kothapally 👋
 
-<!--
-**NagenderK4/NagenderK4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Cybersecurity Graduate Student | Aspiring SOC Analyst & GRC Specialist
 
-Here are some ideas to get you started:
+Welcome to my cybersecurity portfolio! I am currently pursuing my Master's degree in Cybersecurity, focusing on Security Operations (SOC), threat detection, log analysis, and Governance, Risk & Compliance (GRC) frameworks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### Portfolio Highlights
+-  **[SOC Project 1]**: *Coming Soon* - Hands-on log analysis & incident response using Splunk / Wireshark.
+-  **[GRC Project 1]**: *Coming Soon* - NIST SP 800-30 Risk Assessment & Policy Development.
+
+
+
+### Technical Skills & Tools
+- **Frameworks & Standards**: NIST CSF, ISO 27001, SOC 2, Risk Management (NIST 800-30)
+- **Security Operations**: SIEM Log Analysis, Wireshark, Incident Response Fundamentals
+- **Core Knowledge**: Network Security, Identity & Access Management (IAM), CompTIA Security+ (In Progress)
+
+
+
+### Connect With Me
+- **LinkedIn**: www.linkedin.com/in/k-nagender
+- **Email**: kothapallinagender655@gmail.com
