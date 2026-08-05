@@ -7,7 +7,7 @@ Welcome to my cybersecurity portfolio! I am currently pursuing my Master's degre
 
 ### Portfolio Highlights
 -  **[SOC Project 1]**: *Coming Soon* - Hands-on log analysis & incident response using Splunk / Wireshark.
--  **[GRC Project 1]**:  NIST SP 800-30 Risk Assessment & Policy Development.
+-  **[GRC Project 1]**:  NIST SP 800-30 Risk Assessment & Policy Development. {https://github.com/NagenderK4/GRC-Risk-Assessment-NIST-800-30}
 
 
 
