@@ -1,6 +1,6 @@
 # Hi there, I'm Nagender Kothapally 👋
 
-## Cybersecurity Graduate Student | Aspiring SOC Analyst & GRC Specialist
+## Cybersecurity Graduate Student | Aspiring Cybersecurity Analyst & GRC Specialist
 
 Welcome to my cybersecurity portfolio! I am currently pursuing my Master's degree in Cybersecurity, focusing on Security Operations (SOC), threat detection, log analysis, and Governance, Risk & Compliance (GRC) frameworks.
 
