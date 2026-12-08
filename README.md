@@ -7,7 +7,7 @@ Welcome to my cybersecurity portfolio! I am currently pursuing my Master's degre
 
 ### Portfolio Highlights
 * **[Active Directory Kerberos Attack & Defense Lab](https://github.com/NagenderK4/Active-Directory-Kerberos-attack-simulation-lab):** End-to-end simulation of AS-REP Roasting (`T1558.004`) and Kerberoasting (`T1558.003`), Windows Event ID 4769 telemetry analysis, and Group Policy (GPO) hardening.
--  **[GRC Project 1]**:  NIST SP 800-30 Risk Assessment & Policy Development. (https://github.com/NagenderK4/GRC-Risk-Assessment-NIST-800-30) 
+* **[NIST SP 800-30 Risk Assessment & Policy Development](https://github.com/NagenderK4/GRC-Risk-Assessment-NIST-800-30):** Enterprise risk register and threat analysis mapped to NIST CSF 2.0 and NIST SP 800-53 Rev. 5 controls.
 
 
 
